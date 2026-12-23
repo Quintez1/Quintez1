@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36738055/README.md)
 # Quintez Pearson
 
 **IT Security Professional | Identity & Access Management (IAM) | Cloud Security**
